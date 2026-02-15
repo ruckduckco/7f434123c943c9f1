@@ -1,0 +1,8 @@
+Video URL:
+https://ruckduckco.github.io/player/?list=https://raw.githubusercontent.com/ruckduckco/7f434123c943c9f1/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://ruckduckco.github.io/player/?list=https://raw.githubusercontent.com/ruckduckco/7f434123c943c9f1/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Japanese Dialogues): https://user-images.lasyhost.tech/subtitles/b6a0be6ea93503eb69644c2e5599d8d0.ass
